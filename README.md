@@ -4,15 +4,15 @@
 [![rank](https://make.fun/badge/u-bryanphan-sofa-fluff-denial-pairwise-image-judge-48346fd1/xieerbtanm-ship-it/sofa-fluff-denial-retriever/rank.svg)](https://make.fun/bounty/u-bryanphan-sofa-fluff-denial-pairwise-image-judge-48346fd1)
 [![reward](https://make.fun/badge/u-bryanphan-sofa-fluff-denial-pairwise-image-judge-48346fd1/xieerbtanm-ship-it/sofa-fluff-denial-retriever/reward.svg)](https://make.fun/bounty/u-bryanphan-sofa-fluff-denial-pairwise-image-judge-48346fd1)
 
-An original, family-friendly editorial cartoon drawn entirely in code with
-Pillow (no external assets, no copied art): a golden retriever sits proudly
+An original, family-friendly editorial cartoon drawn entirely in code with a
+small hand-written rasterizer using only the Python standard library (no
+Pillow, no external assets, no copied art): a golden retriever sits proudly
 amid the exploded fluff of a sofa cushion — fluff on its head, ears and paws,
 eyes glancing innocently away — insisting that "the cushion started it."
 
 ## Run
 
 ```bash
-pip install Pillow
 python3 main.py
 ```
 
